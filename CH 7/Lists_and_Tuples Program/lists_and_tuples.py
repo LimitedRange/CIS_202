@@ -34,4 +34,4 @@ def main():
     print('Sorted numbers:', numbers)
 
 # Call the main function
-main() 
+main()
